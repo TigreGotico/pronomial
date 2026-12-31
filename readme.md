@@ -7,8 +7,14 @@ Spanish, and Catalan.
 
 ## Install
 
+Install from a clone. The name `pronomial` on PyPI gives version 0.0.8, which does not support Catalan and has no OVOS plugin.
+
 ```bash
-pip install pronomial
+git clone https://github.com/TigreGotico/pronomial
+cd pronomial
+uv venv
+source .venv/bin/activate
+uv pip install .
 ```
 
 ## Usage
